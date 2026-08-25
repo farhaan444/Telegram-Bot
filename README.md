@@ -1,3 +1,5 @@
+
+
 # TELEGRAM BOT - Your Personal Flight Bot: Find the Cheapest Flights and Never Miss a Deal!
 
 _This Telegram bot allows users to conveniently find the cheapest flights and receive price alerts for their desired routes._
@@ -52,7 +54,7 @@ Powered by the Kiwi flight API, this bot makes it easy to search for the best de
    | `KIWI_API_KEY_STD`| Your KIWI API key for Oneway and Return flight search    | None                   |
    | `KIWI_API_KEY_MULTICITY `| Your KIWI API key for Multicity flight search     | None                   |
    | `DATABASE_PATH`   | Your database file path                                  | `database.db`          |
-   | `ADMINISTRATOR`   | Holds a list of telegram chat id's for admin rights      | [Integer]              |
+   | `ADMINISTRATORS`   | Holds a list of telegram chat id's for admin rights      | [Integer]              |
 
 
 ### Database
@@ -95,7 +97,7 @@ python bot.py
 
 1. Build Docker Image with Environment Variables:
 
-   _Replace your-image-name:your-tag with your desired image and tag._
+   _Replace your-image-name:your-tag with your desired image and tag._
 
    ```shell
    docker build --build-arg ENV_FILE=.env -t your-image-name:your-tag
